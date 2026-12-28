@@ -1,0 +1,7 @@
+{
+  "jogo": "luminar",
+  "versao_conteudo": 1,
+  "versao_minima_app": "1.0",
+  "arquivos": [],
+  "notas": "Patches .pck SOMENTE com assets/dados (sem scripts) — regra da política do Play registrada no desenho. Preencher a cada patch: subir o .pck em patches/, adicionar nome + sha256 + tamanho em 'arquivos' e somar +1 em versao_conteudo."
+}
