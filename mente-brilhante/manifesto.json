@@ -1,0 +1,7 @@
+{
+  "jogo": "mente-brilhante",
+  "versao_conteudo": 1,
+  "versao_minima_app": "1.0",
+  "arquivos": [],
+  "notas": "Preencher a cada patch: subir o arquivo, adicionar nome + sha256 + tamanho em 'arquivos' e somar +1 em versao_conteudo."
+}
